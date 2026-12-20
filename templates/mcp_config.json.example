@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "example-stdio": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@<PINNED_VERSION>"
+      ],
+      "env": {
+        "EXAMPLE_VAR": "${EXAMPLE_VAR}"
+      }
+    },
+    "example-remote": {
+      "url": "https://mcp.example.com/mcp"
+    }
+  }
+}

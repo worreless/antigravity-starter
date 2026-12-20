@@ -1,0 +1,27 @@
+{
+  "notify-on-stop": {
+    "enabled": false,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/notify-stop.py",
+        "timeout": 10
+      }
+    ]
+  },
+  "safety-gate": {
+    "enabled": false,
+    "PreToolUse": [
+      {
+        "matcher": "run_command|read_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./scripts/safety-gate.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

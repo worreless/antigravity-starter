@@ -1,0 +1,65 @@
+# Secrets and local configuration. Ignore rules do not remove tracked files or history.
+.env
+.env.*
+!.env.example
+!.env.sample
+mcp_config.json
+.mcp.json
+credentials.json
+*.pem
+*.key
+
+# WARNING: .business/ in THIS template contains tracked placeholders.
+# BEFORE entering private data, ignore .business/ and remove it from the Git index.
+# Check `git ls-files -- .business`; ignoring does not scrub previous history.
+
+# Local Antigravity overrides (never commit secrets or personal overrides)
+.agents/*.local.json
+.agents/hooks.local.json
+
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/
+
+# Builds
+.next/
+dist/
+build/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# Tests and caches
+__pycache__/
+*.pyc
+.cache/
+coverage/
+.nyc_output/
+.vitest-cache/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Internal maintainer working files (not published)
+TEST-PROTOCOL.md
+PUBLICATION-CHECKLIST.md
+retrospectives/*deep-review*
+retrospectives/*dry-run*
+retrospectives/*known-limitations*
+retrospectives/*pre-release*
+retrospectives/*ready-for-release*
